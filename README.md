@@ -12,7 +12,7 @@
 
 ## Requirements
 
-`Shader` requires Swift 6.0 and iOS 13.0 or later. The Swift package uses Swift tools 6.0, and the CocoaPods deployment target is iOS 13.0.
+`Shader` requires Swift 6.0 and iOS 15.0 or later. The Swift package uses Swift tools 6.0, and the CocoaPods deployment target is iOS 15.0.
 
 ## Installation
 

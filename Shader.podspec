@@ -8,7 +8,7 @@
 
 Pod::Spec.new do |s|
   s.name             = 'Shader'
-  s.version          = '2.0.0'
+  s.version          = '2.1.0'
   s.summary          = 'Easiest way to make shade view with Swift 6'
 
   s.description      = <<-DESC
@@ -23,7 +23,7 @@ Easiest way to make shade view with Swift 3. You can make coachmark with this li
   s.source_files     = 'Shader/*.swift'
 
   s.swift_version = '6.0'
-  s.ios.deployment_target = '13.0'
+  s.ios.deployment_target = '15.0'
 
   s.frameworks = 'UIKit','QuartzCore'
   s.requires_arc = true
