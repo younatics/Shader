@@ -1,7 +1,6 @@
 # Shader
 [![Swift Package Manager](https://img.shields.io/badge/Swift_Package_Manager-compatible-brightgreen.svg?style=flat)](Package.swift)
-[![CocoaPods](https://img.shields.io/cocoapods/v/Shader.svg?style=flat)](http://cocoapods.org/pods/Shader)
-[![Platform](https://img.shields.io/badge/platform-iOS%2013.0%2B-blue.svg?style=flat)](Package.swift)
+[![Platform](https://img.shields.io/badge/platform-iOS%2015.0%2B-blue.svg?style=flat)](Package.swift)
 [![Swift 6.0](https://img.shields.io/badge/Swift-6.0-orange.svg?style=flat)](https://developer.apple.com/swift/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg?style=flat)](https://github.com/younatics/Shader/blob/master/LICENSE)
 
@@ -12,7 +11,7 @@
 
 ## Requirements
 
-`Shader` requires Swift 6.0 and iOS 15.0 or later. The Swift package uses Swift tools 6.0, and the CocoaPods deployment target is iOS 15.0.
+`Shader` requires Swift 6.0 and iOS 15.0 or later. Install it with Swift Package Manager (Swift tools 6.0).
 
 ## Installation
 
@@ -30,15 +29,6 @@ Or add it to your `Package.swift`:
 dependencies: [
     .package(url: "https://github.com/younatics/Shader.git", from: "2.0.0")
 ]
-```
-
-### CocoaPods
-
-Shader is available through [CocoaPods](http://cocoapods.org). To install
-it, simply add the following line to your Podfile:
-
-```ruby
-pod 'Shader', '~> 2.0.0'
 ```
 
 ## Usage
